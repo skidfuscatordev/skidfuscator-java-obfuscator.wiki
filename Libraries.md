@@ -11,3 +11,4 @@ To add dependencies, it's quite simple:
 
 Example:
 ```java -jar obfuscator-1.0.0-SNAPSHOT.jar -li=libs -ex exception.txt FluffyClicker.jar```
+![Image of example](https://i.imgur.com/AYxEoYp.png)

@@ -52,5 +52,5 @@ If you'd like to read more about Regex, find out here: [Regex tutorial](https://
 Now, you'll want to create an exclusion file, and here you'll be able to mess around:
 ```java
 method{main} // This will match any method with the name "main"
-class{^com\\/apache} // This will match any method which starts with "com.apache" (any class name replaces the "." with "/"
+class{^com\/apache} // This will match any method which starts with "com.apache" (any class name replaces the "." with "/"
 ```

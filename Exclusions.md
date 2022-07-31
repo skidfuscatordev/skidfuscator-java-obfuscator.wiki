@@ -6,7 +6,7 @@ important to understand basic regex.
 ## Basics of Regex (Regular expressions)
 
 - Here's a basic string to match everything:
-```regex
+```sh
 (.*?)
 ```
 
@@ -19,7 +19,7 @@ zeigzoegze // Matches!
 ***
 
 - To match any string which contains "roar", you'd have
-```regex
+```sh
 roar
 ````
 

@@ -54,3 +54,8 @@ Now, you'll want to create an exclusion file, and here you'll be able to mess ar
 method{main} // This will match any method with the name "main"
 class{^com\/apache} // This will match any method which starts with "com.apache" (any class name replaces the "." with "/"
 ```
+
+For example, if you want to only obfuscate the content of the com.example package you can use this:
+```JAVA
+class{^(?!(com\/example)).*$}
+```

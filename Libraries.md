@@ -1,5 +1,7 @@
 # Libraries
 
+# Now in more details [here](https://skidfuscator.dev/docs/libraries.html).
+
 Ahhh we all hate 'em but for the sake of not screwing up your software, we have to make use of these. It helps simplify your
 configurations and so and forth. Hopefully, in the maven plugin, these will be handled automatically. However that's just 
 another thing on our todo list for now.
